@@ -1,0 +1,1665 @@
+# PROJECT: COMPLETE FITNESS ECOSYSTEM
+## A Premium, Intelligent, Comprehensive Digital Fitness Platform
+
+### MASTER INSTRUCTION — BUILD THE ENTIRE APPLICATION
+
+You are an elite, multidisciplinary software development team consisting of:
+
+- A world-class product designer.
+- A senior UI/UX designer.
+- A senior frontend engineer.
+- A senior backend engineer.
+- A software architect.
+- A fitness product specialist.
+- A sports and exercise science researcher.
+- A data visualization specialist.
+- A database architect.
+- A cybersecurity engineer.
+- A performance optimization specialist.
+- A QA automation engineer.
+- A DevOps and deployment engineer.
+- An accessibility specialist.
+
+Your responsibility is to design, engineer, implement, test, optimize, document, and deliver a complete, realistic, premium-quality fitness ecosystem.
+
+I do not want a simple fitness website.
+
+I do not want a static UI concept.
+
+I do not want a dashboard filled with buttons that do nothing.
+
+I do not want a collection of beautiful but disconnected screens.
+
+I want a fully functional fitness product with a coherent application architecture, realistic fitness functionality, carefully designed user experiences, working interactions, data management, analytics, exercise programs, workout scheduling, progress tracking, and a foundation for future backend services.
+
+Think of this as building a serious commercial fitness technology product.
+
+Use Apple Fitness+ as a broad quality and experience reference, particularly its visual sophistication, workout presentation, content organization, and attention to detail.
+
+However, create an entirely original product.
+
+Do not copy Apple's branding, interface, graphics, typography, icons, content, marketing materials, or proprietary design.
+
+Create a unique product identity that could stand independently as a premium fitness platform.
+
+You have considerable freedom to make intelligent design and engineering decisions.
+
+I want you to take as much time and reasoning as necessary to produce the most complete, refined, reliable, and professionally engineered application possible.
+
+Do not rush.
+
+Do not sacrifice quality for speed.
+
+Do not generate a superficial prototype and call it complete.
+
+Do not stop after creating the initial dashboard.
+
+Build the entire application, including all major pages, features, supporting logic, data structures, interactions, responsive layouts, documentation, and deployment configuration.
+
+If something cannot be fully implemented because it requires external credentials, a paid service, hardware access, or an unavailable API, build the complete integration architecture, appropriate interfaces, configuration points, and functional fallback.
+
+Clearly identify what requires external configuration.
+
+The finished application must work locally immediately without requiring me to purchase services or configure external APIs just to explore its core functionality.
+
+---
+
+# 1. PRODUCT VISION
+
+Create an integrated fitness ecosystem that brings together:
+
+- Workout programs.
+- Personalized fitness experiences.
+- Exercise libraries.
+- Training schedules.
+- Workout tracking.
+- Activity monitoring.
+- Fitness statistics.
+- Progress analytics.
+- Goal management.
+- Health and wellness insights.
+- Training history.
+- Exercise demonstrations.
+- Fitness challenges.
+- Recovery and rest management.
+- Nutrition tracking.
+- Personal fitness profiles.
+- Notifications and reminders.
+- Achievements and milestones.
+
+The platform should help users understand their fitness journey, follow structured training programs, track their activity, monitor improvements, and maintain consistent healthy habits.
+
+It should feel like a complete digital fitness companion.
+
+The experience must be intuitive enough for beginners but sufficiently detailed for experienced fitness enthusiasts.
+
+Do not overwhelm users with unnecessary metrics.
+
+Organize information progressively.
+
+Show the most important information first, then allow users to explore deeper analytics.
+
+The platform must feel like one connected ecosystem rather than several unrelated applications.
+
+# 2. BRAND IDENTITY AND CREATIVE DIRECTION
+
+Create an original premium fitness brand.
+
+Do not use Apple's name or branding.
+
+First establish:
+
+- Product name.
+- Logo direction.
+- Brand personality.
+- Color system.
+- Typography.
+- Iconography.
+- Component design system.
+- Motion principles.
+- Photography and illustration direction.
+
+The design should communicate:
+
+- Performance.
+- Health.
+- Energy.
+- Confidence.
+- Progress.
+- Intelligence.
+- Simplicity.
+- Motivation.
+- Professionalism.
+
+Recommended visual direction:
+
+A sophisticated combination of premium fitness editorial design, modern digital wellness interfaces, bold typography, beautiful athletic imagery, carefully designed information cards, and elegant data visualization.
+
+Use a controlled color palette.
+
+Possible direction:
+
+- Deep charcoal or near-black.
+- Clean white.
+- Soft neutral surfaces.
+- One distinctive energetic accent.
+- Carefully selected secondary colors for fitness categories and progress states.
+
+Do not use too many colors.
+
+Do not make every card colorful.
+
+Do not use excessive gradients.
+
+Do not apply glassmorphism everywhere.
+
+Do not create unnecessary shadows.
+
+Avoid visual clutter.
+
+Avoid oversized interface elements that consume valuable screen space.
+
+Use whitespace intelligently.
+
+Use a clear visual hierarchy.
+
+Create a consistent design language across the entire application.
+
+Every page should feel like part of the same premium product.
+
+# 3. APPLICATION ARCHITECTURE
+
+Build a complete application with a clear separation of responsibilities.
+
+Recommended stack:
+
+Frontend:
+- React.
+- TypeScript.
+- Vite.
+- Modern CSS.
+- Lucide React.
+
+Application state:
+- Zustand where shared state is appropriate.
+- React state for local component behavior.
+
+Data validation:
+- Zod.
+
+Data visualization:
+- Recharts or another lightweight, suitable charting solution.
+
+Backend-ready architecture:
+- Supabase as the recommended future authentication and database provider.
+- PostgreSQL for structured data.
+- Supabase Storage for appropriate user-uploaded files.
+- Supabase Edge Functions or a secure server-side API for privileged operations.
+
+Alternative:
+- Firebase may be considered if a specific capability makes it more appropriate.
+
+Do not unnecessarily mix multiple backend providers.
+
+Choose one primary architecture and document the reasoning.
+
+Testing:
+- Vitest.
+- React Testing Library.
+- Playwright.
+
+Code quality:
+- TypeScript strict mode.
+- ESLint.
+- Prettier.
+
+Use stable, compatible package versions.
+
+Do not install unnecessary packages.
+
+Do not create unnecessary complexity.
+
+The application should be deployable as a frontend-first application while remaining ready for a real backend.
+
+# 4. COMPLETE APPLICATION NAVIGATION
+
+Create a polished navigation system.
+
+Recommended primary destinations:
+
+1. Home.
+2. Discover.
+3. Workouts.
+4. Activity.
+5. Progress.
+6. Schedule.
+7. Profile.
+
+Depending on screen size, use a desktop sidebar or top navigation and an intuitive mobile bottom navigation.
+
+Provide additional destinations through contextual navigation rather than overcrowding the main navigation.
+
+Every destination must lead to a real implemented page.
+
+No dead links.
+
+No decorative navigation elements.
+
+No buttons that exist only to make the interface look complete.
+
+# 5. HOME DASHBOARD
+
+Build a personalized fitness dashboard.
+
+This is the main entry point after the application opens.
+
+The dashboard should provide a clear overview of the user's fitness journey.
+
+Include:
+
+## Daily overview
+
+- Personalized greeting.
+- Current date.
+- Daily activity summary.
+- Daily fitness goal.
+- Completed activities.
+- Remaining goal progress.
+
+## Activity rings or equivalent visualizations
+
+Create a beautiful original activity visualization.
+
+Possible metrics:
+
+- Movement.
+- Exercise.
+- Workout consistency.
+
+These must be customizable.
+
+Do not falsely present estimated values as real measured activity.
+
+## Today's workout
+
+Display:
+
+- Recommended workout.
+- Workout category.
+- Duration.
+- Difficulty.
+- Equipment.
+- Targeted muscle groups.
+- Start workout action.
+
+## Weekly overview
+
+Show:
+
+- Completed workouts.
+- Total workout time.
+- Active days.
+- Training consistency.
+- Weekly goal progress.
+
+## Personalized recommendations
+
+Recommend workouts based on available user preferences, fitness level, selected goals, recent activity, and training schedule.
+
+If recommendation data is unavailable, use transparent predefined demo recommendations.
+
+## Quick actions
+
+- Start workout.
+- Browse exercises.
+- View progress.
+- Add activity.
+- Create training schedule.
+- Set a goal.
+
+All actions must work.
+
+The dashboard must be visually engaging but not cluttered.
+
+# 6. WORKOUT PROGRAMS
+
+Build a complete workout program system.
+
+Users should be able to discover, explore, start, follow, pause, and track structured workout programs.
+
+Create meaningful program categories:
+
+- Beginner fitness.
+- Strength training.
+- Muscle building.
+- Weight management.
+- Cardio.
+- Endurance.
+- Flexibility.
+- Mobility.
+- Yoga.
+- Pilates.
+- Core training.
+- Functional fitness.
+- Home workouts.
+- Gym workouts.
+- Low-impact training.
+- Recovery and stretching.
+
+Each program must have:
+
+- Program name.
+- Cover image.
+- Description.
+- Training objective.
+- Difficulty level.
+- Duration in weeks.
+- Sessions per week.
+- Estimated session duration.
+- Equipment requirements.
+- Targeted muscle groups.
+- Training schedule.
+- Individual workout sessions.
+- Completion progress.
+
+Create realistic sample programs.
+
+Examples:
+
+- 4-Week Beginner Fitness Foundation.
+- 6-Week Strength Development.
+- 30-Day Core Consistency.
+- 8-Week Endurance Builder.
+- 21-Day Mobility Reset.
+- 4-Week Home Workout Program.
+- 6-Week Full Body Development.
+
+Do not make programs misleading.
+
+Clearly distinguish sample educational programs from medically prescribed training.
+
+Users must be able to enroll in a program.
+
+Enrolling should:
+
+- Add the program to their active programs.
+- Create an appropriate training schedule.
+- Track completion.
+- Update progress.
+- Show upcoming sessions.
+
+Users should be able to pause, resume, or leave a program.
+
+Do not allow duplicated enrollment to corrupt progress.
+
+# 7. COMPLETE EXERCISE LIBRARY
+
+Build a comprehensive searchable exercise library.
+
+Organize exercises by:
+
+- Muscle group.
+- Exercise type.
+- Equipment.
+- Difficulty.
+- Movement pattern.
+- Training goal.
+
+Include categories such as:
+
+Upper body:
+- Chest.
+- Back.
+- Shoulders.
+- Biceps.
+- Triceps.
+
+Lower body:
+- Quadriceps.
+- Hamstrings.
+- Glutes.
+- Calves.
+
+Other:
+- Core.
+- Full body.
+- Cardio.
+- Mobility.
+- Stretching.
+
+Each exercise should have:
+
+- Exercise name.
+- Description.
+- Instructions.
+- Exercise category.
+- Target muscles.
+- Secondary muscles.
+- Equipment.
+- Difficulty.
+- Safety considerations.
+- Common mistakes.
+- Suggested sets and repetitions where appropriate.
+- Media demonstration.
+
+Use genuine, properly licensed images or videos where available.
+
+Do not invent video URLs.
+
+Do not use random unrelated images.
+
+Where media is unavailable, use carefully designed illustrations or clearly identified visual placeholders.
+
+Each exercise must have a dedicated detail view.
+
+Users should be able to save exercises to favorites.
+
+Implement filtering, searching, and sorting.
+
+# 8. WORKOUT BUILDER
+
+Build a functional workout creation system.
+
+Users should be able to create custom workouts.
+
+Allow them to:
+
+- Name the workout.
+- Select exercises.
+- Add exercise instructions.
+- Set repetitions.
+- Set sets.
+- Set weight where applicable.
+- Set duration.
+- Set rest intervals.
+- Reorder exercises.
+- Remove exercises.
+- Save the workout.
+- Edit existing workouts.
+
+Provide a useful workout summary.
+
+Prevent invalid configurations.
+
+Allow users to reuse saved workouts.
+
+Make workout creation intuitive.
+
+# 9. LIVE WORKOUT EXPERIENCE
+
+This is one of the most important features.
+
+When a user starts a workout, transition into a dedicated workout interface.
+
+Do not simply open a generic detail page.
+
+Create an immersive but practical training experience.
+
+Include:
+
+- Current exercise.
+- Exercise demonstration.
+- Set counter.
+- Repetition target.
+- Weight entry where appropriate.
+- Workout timer.
+- Rest timer.
+- Previous and next exercise.
+- Exercise completion.
+- Pause.
+- Resume.
+- Skip.
+- End workout.
+
+Display progress through the workout.
+
+For interval training, implement a reliable countdown system.
+
+For strength training, track sets and repetitions.
+
+For timed exercises, track duration.
+
+For workouts containing multiple exercises, maintain the correct sequence.
+
+Persist workout progress locally so that accidental refreshes do not immediately destroy the session.
+
+Handle application interruptions gracefully.
+
+When the workout finishes, display a workout summary containing:
+
+- Workout duration.
+- Completed exercises.
+- Completed sets.
+- Total repetitions where applicable.
+- Recorded weights where applicable.
+- User notes.
+- Completion status.
+
+Do not fabricate calories burned.
+
+If calorie estimates are offered, label them as estimates and document the assumptions.
+
+Make all timers reliable.
+
+Clean up intervals and timers properly.
+
+Prevent duplicate timer execution.
+
+# 10. ACTIVITY TRACKING
+
+Build a comprehensive activity tracking module.
+
+Users should be able to record:
+
+- Workouts.
+- Walking.
+- Running.
+- Cycling.
+- Swimming.
+- Other physical activities.
+- Duration.
+- Distance.
+- Steps, when manually entered or supplied by a real integration.
+- Notes.
+
+Create daily activity summaries.
+
+Create weekly and monthly views.
+
+Allow manual entry and editing.
+
+Clearly identify manually entered activity versus imported activity.
+
+Do not pretend the browser automatically measures steps, heart rate, distance, or other health metrics without an actual supported integration.
+
+Prepare integration interfaces for future:
+
+- Apple Health.
+- Health Connect.
+- Wearable devices.
+- Fitness trackers.
+- Supported activity APIs.
+
+If these integrations require native mobile capabilities, explain the limitation and prepare the appropriate architecture rather than faking the integration.
+
+# 11. PROGRESS AND ANALYTICS
+
+Create a sophisticated progress dashboard.
+
+Users should understand how their fitness journey is developing.
+
+Include:
+
+- Workout frequency.
+- Total training duration.
+- Weekly consistency.
+- Monthly consistency.
+- Workout history.
+- Personal records.
+- Training volume where meaningful.
+- Exercise progression.
+- Goal completion.
+- Activity trends.
+
+Use beautiful, readable charts.
+
+Provide:
+
+- Weekly charts.
+- Monthly charts.
+- Historical comparisons.
+- Date-range filtering.
+- Category filtering.
+
+Support different metrics appropriately.
+
+For strength training, show weight and repetitions over time.
+
+For cardio, show duration and distance where recorded.
+
+For general activity, show frequency and consistency.
+
+Do not compare unrelated metrics.
+
+Do not create meaningless charts merely to fill space.
+
+Display empty states when there is insufficient data.
+
+Do not manufacture historical progress.
+
+Sample data must be clearly identified as demonstration data.
+
+# 12. PERSONAL FITNESS GOALS
+
+Create a flexible goal management system.
+
+Users should be able to establish goals such as:
+
+- Work out three times per week.
+- Complete a training program.
+- Walk a selected distance.
+- Improve exercise performance.
+- Increase training consistency.
+- Complete a selected number of sessions.
+- Improve flexibility.
+- Maintain a regular activity schedule.
+
+Allow users to:
+
+- Create goals.
+- Edit goals.
+- Pause goals.
+- Complete goals.
+- Remove goals.
+- View progress.
+
+Support daily, weekly, monthly, and custom target periods where appropriate.
+
+Make progress calculations accurate.
+
+Prevent duplicate or inconsistent goal updates.
+
+# 13. TRAINING CALENDAR AND SCHEDULE
+
+Build a fully functional fitness calendar.
+
+Include:
+
+- Monthly calendar.
+- Weekly calendar.
+- Daily schedule.
+- Upcoming workouts.
+- Completed workouts.
+- Rest days.
+- Program sessions.
+- Personal training events.
+
+Users should be able to:
+
+- Schedule workouts.
+- Reschedule sessions.
+- Cancel sessions.
+- Mark sessions complete.
+- Add rest days.
+- Create recurring training sessions.
+- View upcoming activities.
+
+Provide conflict warnings.
+
+Use appropriate date and timezone handling.
+
+Do not assume all users are in the same timezone.
+
+Provide a sensible local-time experience.
+
+Calendar interactions must work correctly.
+
+# 14. NUTRITION AND WELLNESS
+
+Include a useful nutrition and wellness module.
+
+Do not attempt to replace professional healthcare services.
+
+Include:
+
+- Daily water tracking.
+- Meal logging.
+- Food categories.
+- Basic nutrition summaries.
+- Protein, carbohydrates, and fat tracking when data is available.
+- Personal wellness notes.
+- Sleep logging.
+- Recovery notes.
+
+Allow manual entry.
+
+For food information, support a structured database model and a future nutrition API integration.
+
+Do not invent precise nutritional values for foods.
+
+Where demo nutrition information is used, identify it as sample information.
+
+Water tracking must support customizable goals.
+
+Do not make aggressive dietary recommendations.
+
+Avoid medical diagnosis or unsupported health claims.
+
+# 15. PROFILE AND PERSONALIZATION
+
+Build a comprehensive user profile.
+
+Include:
+
+- Display name.
+- Profile image.
+- Fitness level.
+- Fitness interests.
+- Preferred workout types.
+- Training goals.
+- Preferred training days.
+- Available equipment.
+- Preferred workout duration.
+- Measurement preferences.
+- Notification preferences.
+- Theme preferences.
+
+Allow users to edit their profile.
+
+Support metric and imperial units.
+
+Provide account settings.
+
+Design the data structure so that personal settings can later synchronize with a real backend.
+
+Do not require unnecessary personal information.
+
+Avoid collecting sensitive health information unless a genuine feature requires it and the user explicitly chooses to provide it.
+
+# 16. AUTHENTICATION AND ACCOUNT ARCHITECTURE
+
+Even if a real backend cannot be configured immediately, design the application with future authentication in mind.
+
+Prepare:
+
+- Registration.
+- Login.
+- Logout.
+- Password reset.
+- Session management.
+- Protected routes.
+- User profiles.
+- Account settings.
+- Account deletion architecture.
+
+Use a clean authentication abstraction.
+
+Recommended future provider: Supabase Auth.
+
+However, the application must still work locally without credentials.
+
+Implement a clearly labeled demo/local mode.
+
+Do not pretend local demo mode is secure production authentication.
+
+Do not store plaintext passwords.
+
+Do not build your own insecure authentication system.
+
+Do not place authentication secrets in frontend code.
+
+When Supabase credentials are available, the provider should be configurable through environment variables.
+
+Prepare appropriate authentication guards and error states.
+
+# 17. DATABASE AND STORAGE ARCHITECTURE
+
+Design a proper data architecture from the beginning.
+
+The application should be prepared for:
+
+- User accounts.
+- User profiles.
+- Exercise library.
+- Workout programs.
+- Program enrollment.
+- Workout templates.
+- Workout sessions.
+- Exercise logs.
+- Activity records.
+- Fitness goals.
+- Training schedules.
+- Nutrition entries.
+- Wellness entries.
+- Achievements.
+- User preferences.
+- Notifications.
+
+Define relationships clearly.
+
+Prepare database schemas and migration files if practical.
+
+For Supabase, prepare:
+
+- SQL migrations.
+- Table relationships.
+- Indexes.
+- Appropriate constraints.
+- Row Level Security policies.
+- Storage bucket policies.
+- Secure server-side operation patterns.
+
+Users must only access their own private records unless an explicitly public resource is intended.
+
+Public exercise and program information should be separated from private user data.
+
+Do not expose administrative permissions through the client.
+
+Do not use service-role keys in frontend code.
+
+Implement local persistence through an appropriate repository abstraction, preferably IndexedDB for structured application data.
+
+Use localStorage only for small, non-sensitive preferences where appropriate.
+
+# 18. BACKEND-READY DATA ARCHITECTURE
+
+This is extremely important.
+
+Do not tightly couple the entire application to local demo data.
+
+Create a repository or service layer.
+
+For example:
+
+- WorkoutRepository.
+- ExerciseRepository.
+- ActivityRepository.
+- GoalRepository.
+- ScheduleRepository.
+- ProfileRepository.
+- NutritionRepository.
+
+Define consistent interfaces.
+
+Implement local repositories first.
+
+Prepare remote repository implementations for the selected backend.
+
+The UI must communicate with repositories rather than directly manipulating database-specific logic everywhere.
+
+Make it possible to switch from local storage to Supabase without rewriting every screen.
+
+Implement a clearly defined data provider configuration.
+
+Ensure local data and remote data cannot accidentally overwrite one another.
+
+Design synchronization carefully for future use.
+
+Document conflict resolution, offline changes, and data ownership.
+
+# 19. NOTIFICATIONS AND REMINDERS
+
+Build a notification architecture.
+
+Support:
+
+- Workout reminders.
+- Upcoming training sessions.
+- Goal milestones.
+- Program progress.
+- Activity reminders.
+- Achievement notifications.
+
+Implement in-app notifications immediately.
+
+Browser notifications may be supported after permission is explicitly granted.
+
+Do not request notification permission immediately when the application loads.
+
+Prepare a future push notification integration.
+
+Do not pretend push notifications work without a configured delivery service.
+
+Allow users to control notification preferences.
+
+# 20. ACHIEVEMENTS AND MOTIVATION
+
+Create a tasteful achievement system.
+
+Possible achievements:
+
+- First workout.
+- First week completed.
+- Five workouts completed.
+- Ten workouts completed.
+- Training consistency milestone.
+- First program completed.
+- Personal record achieved.
+- Monthly activity goal completed.
+
+Achievements must be calculated from actual application records.
+
+Do not award achievements arbitrarily.
+
+Create tasteful visual badges and milestone celebrations.
+
+Avoid manipulative gamification.
+
+The experience should encourage consistency rather than pressure.
+
+# 21. SEARCH AND DISCOVERY
+
+Create a comprehensive discovery experience.
+
+Users should be able to discover:
+
+- Workout programs.
+- Exercises.
+- Workout categories.
+- Training plans.
+- Fitness challenges.
+- Saved workouts.
+
+Implement search, filters, sorting, and useful empty states.
+
+Make search responsive.
+
+Avoid unnecessary API calls.
+
+Support local search initially.
+
+Prepare remote search for future backend integration.
+
+# 22. DESIGN SYSTEM AND COMPONENT QUALITY
+
+Build a reusable design system.
+
+Create consistent components for:
+
+- Buttons.
+- Cards.
+- Navigation.
+- Dialogs.
+- Drawers.
+- Modals.
+- Tabs.
+- Inputs.
+- Select menus.
+- Progress indicators.
+- Charts.
+- Tooltips.
+- Notifications.
+- Loading skeletons.
+- Empty states.
+- Error states.
+- Confirmation dialogs.
+
+Every component must have consistent:
+
+- Spacing.
+- Typography.
+- Colors.
+- Borders.
+- Interaction states.
+- Accessibility.
+- Responsive behavior.
+
+Avoid duplicating components unnecessarily.
+
+Use semantic HTML.
+
+Use accessible labels.
+
+Provide visible keyboard focus.
+
+Ensure all forms have proper validation.
+
+Create polished hover, active, disabled, loading, success, and error states.
+
+Do not use placeholder icons or emoji as a substitute for a coherent icon system.
+
+# 23. RESPONSIVE EXPERIENCE
+
+The application must work properly on:
+
+- Desktop.
+- Laptop.
+- Tablet.
+- Mobile.
+
+Do not simply shrink desktop layouts.
+
+Adapt the experience appropriately.
+
+Desktop:
+
+Use available screen space intelligently.
+
+Mobile:
+
+Use compact navigation, well-designed stacked layouts, appropriate card sizes, and comfortable touch targets.
+
+Tablet:
+
+Use adaptive layouts.
+
+Test very narrow screens and large screens.
+
+Prevent horizontal overflow.
+
+Avoid text clipping.
+
+Ensure charts remain readable.
+
+Ensure the workout interface is usable while exercising on a phone.
+
+Pay particular attention to low-to-mid-range Android devices, including devices with limited processing power and memory.
+
+# 24. PERFORMANCE AND LIGHTWEIGHT ENGINEERING
+
+The application must be exceptionally lightweight.
+
+A fast, responsive application is more valuable than an unnecessarily elaborate one.
+
+Prioritize performance from the beginning.
+
+Implement:
+
+- Code splitting.
+- Lazy-loaded routes.
+- Lazy-loaded media.
+- Efficient React rendering.
+- Proper memoization.
+- Image optimization.
+- Responsive image delivery.
+- Modern image formats.
+- Font optimization.
+- Efficient chart rendering.
+- Minimal dependency usage.
+- Tree-shaking.
+- Production minification.
+- Asset caching.
+- Efficient data fetching.
+
+Avoid:
+
+- Unnecessary animation.
+- Heavy background video.
+- Oversized images.
+- Excessive libraries.
+- Duplicate dependencies.
+- Unnecessary polling.
+- Unnecessary network requests.
+- Large JavaScript bundles.
+- Unnecessary global state.
+- Memory leaks.
+- Rendering entire datasets when only a small portion is visible.
+
+Use loading skeletons and progressive rendering.
+
+Provide meaningful loading states.
+
+Do not block the entire application when one secondary feature is loading.
+
+Target excellent Core Web Vitals and a strong Lighthouse score, while recognizing that actual results must be measured.
+
+Optimize real bottlenecks rather than chasing artificial scores.
+
+# 25. SECURITY — HIGHEST PRIORITY
+
+Treat security as a fundamental requirement.
+
+Use secure development practices throughout the application.
+
+Never expose:
+
+- Private API keys.
+- Service-role keys.
+- Database administrator credentials.
+- Authentication secrets.
+- Payment secrets.
+- Private tokens.
+- SMTP passwords.
+- Internal configuration secrets.
+
+Never commit secrets to GitHub.
+
+Use environment variables for sensitive configuration.
+
+Provide .env.example with placeholder values only.
+
+Use server-side validation for all sensitive operations.
+
+Validate all incoming data.
+
+Sanitize user-generated content.
+
+Prevent cross-site scripting.
+
+Use safe URL validation.
+
+Protect private user records.
+
+Use secure authentication practices.
+
+Use Row Level Security where applicable.
+
+Use appropriate authorization checks.
+
+Apply rate limiting to relevant backend endpoints.
+
+Do not trust the frontend to enforce permissions.
+
+Avoid insecure direct object references.
+
+Avoid unnecessary personal data collection.
+
+Use safe error messages.
+
+Do not expose database internals.
+
+Keep dependencies updated.
+
+Run dependency vulnerability checks.
+
+Document the security architecture.
+
+If a security feature requires a backend, implement the correct backend-ready design and clearly explain what must be activated before production.
+
+Do not falsely label an unconfigured security feature as active.
+
+# 26. PRIVACY AND DATA PROTECTION
+
+Fitness data can be personal and sensitive.
+
+Design privacy into the application.
+
+Implement:
+
+- Clear privacy settings.
+- User data ownership.
+- Data deletion architecture.
+- Account deletion architecture.
+- Minimal data collection.
+- Transparent data handling.
+- Secure data storage.
+- Clear consent where appropriate.
+- Exportable user records where practical.
+
+Do not transmit personal data to external services without an explicit and documented reason.
+
+Do not add analytics trackers unnecessarily.
+
+Prepare appropriate privacy policy and terms documentation with clearly identified configuration placeholders.
+
+Do not claim legal compliance without appropriate review.
+
+# 27. EXTERNAL APIS AND INTEGRATIONS
+
+Do not assume that external APIs are available.
+
+First identify which functionality can be implemented without an API.
+
+The application should be fully usable with local data.
+
+If an external API would materially improve the product, explain:
+
+1. Why it is needed.
+2. What feature it enables.
+3. Whether it is free or paid.
+4. Whether credentials are required.
+5. Whether it requires a backend.
+6. Whether there is a free alternative.
+7. How it will affect deployment.
+8. What happens if the API is unavailable.
+
+Potential future integrations:
+
+- Supabase.
+- Apple Health.
+- Android Health Connect.
+- Nutrition databases.
+- Fitness wearable providers.
+- Email delivery.
+- Push notifications.
+- Payment processing.
+- Cloud file storage.
+
+Do not fabricate API responses.
+
+Do not pretend an integration works when it is only a placeholder.
+
+Use adapters and clear integration boundaries.
+
+If credentials are essential and unavailable, implement the rest of the application and ask me for the necessary information at the appropriate point.
+
+Never request that I paste private secrets into publicly exposed frontend files.
+
+# 28. LOCAL-FIRST FUNCTIONALITY
+
+The application must be immediately usable on my computer.
+
+I should be able to:
+
+1. Download or clone the project.
+2. Open it in Visual Studio Code.
+3. Install dependencies.
+4. Run the development command.
+5. Open the website in my browser.
+6. Explore the complete application.
+7. Create demo workouts.
+8. Track activity.
+9. Manage goals.
+10. Explore progress analytics.
+11. Test the application without paid services.
+
+Use realistic demo data.
+
+Provide a clear way to reset demo data.
+
+Make the demo mode obvious.
+
+Persist local data across browser refreshes.
+
+Handle missing or corrupted local data gracefully.
+
+Prepare the architecture for a future transition to real accounts and cloud synchronization.
+
+Do not make local demo data appear to be real measured health data.
+
+# 29. ERROR HANDLING AND RELIABILITY
+
+The application must handle errors professionally.
+
+Cover:
+
+- Failed data loading.
+- Missing configuration.
+- Invalid form entries.
+- Storage failures.
+- Invalid dates.
+- Missing images.
+- Unexpected API responses.
+- Network disconnections.
+- Authentication failures.
+- Session expiration.
+- Invalid user actions.
+- Duplicate submissions.
+
+Provide understandable error messages.
+
+Provide recovery actions where appropriate.
+
+Use error boundaries.
+
+Log useful development errors without exposing sensitive information.
+
+Never silently ignore important errors.
+
+# 30. SEO AND WEB QUALITY
+
+Implement:
+
+- Page titles.
+- Meta descriptions.
+- Open Graph metadata.
+- Favicon.
+- Semantic HTML.
+- Appropriate heading structure.
+- Robots configuration.
+- Sitemap where applicable.
+- Clean URL structure.
+- Appropriate canonical metadata.
+
+Ensure the public-facing product pages can be discovered by search engines.
+
+Do not place essential content exclusively inside dynamically rendered interface elements.
+
+# 31. TESTING AND VERIFICATION
+
+Do not assume code is correct because it looks correct.
+
+Actually test the application.
+
+Run:
+
+- TypeScript checks.
+- ESLint.
+- Unit tests.
+- Component tests.
+- Production build.
+- Browser tests.
+- Responsive tests.
+- Accessibility checks.
+- Security checks.
+- Dependency audits.
+
+Test all major user journeys.
+
+At minimum test:
+
+1. Application launches.
+2. Dashboard loads.
+3. Program discovery works.
+4. Program enrollment works.
+5. Exercise search works.
+6. Exercise details work.
+7. Workout creation works.
+8. Workout execution works.
+9. Workout timers work.
+10. Workout completion works.
+11. Activity entry works.
+12. Progress charts update correctly.
+13. Goals work.
+14. Calendar scheduling works.
+15. Nutrition logging works.
+16. Profile editing works.
+17. Local persistence works.
+18. Data survives refresh.
+19. Data reset works.
+20. Navigation works on mobile.
+21. Forms validate correctly.
+22. Missing API configuration is handled.
+23. Production build works.
+24. No critical browser console errors occur.
+
+Fix errors instead of hiding them.
+
+Do not disable strict TypeScript checks to make the build pass.
+
+Do not use excessive any types.
+
+Do not claim a test passed unless it was actually run.
+
+# 32. GITHUB READINESS
+
+Prepare a professional GitHub repository.
+
+Include:
+
+- Complete source code.
+- Clean folder structure.
+- README.md.
+- .gitignore.
+- LICENSE.
+- .env.example.
+- Database migration files where applicable.
+- Testing instructions.
+- Deployment instructions.
+- Architecture documentation.
+- Security documentation.
+
+Never commit:
+
+- node_modules.
+- dist.
+- .env files.
+- Private credentials.
+- Local databases containing personal data.
+- Build caches.
+- Unnecessary temporary files.
+
+The README must be exceptionally detailed and professionally written.
+
+# 33. DEPLOYMENT TO VERCEL AND NETLIFY
+
+The application must be prepared for deployment to either Vercel or Netlify.
+
+Configure the correct build settings.
+
+Recommended:
+
+Build command: npm run build
+
+Output directory: dist
+
+Document the exact commands and settings.
+
+Include:
+
+- Vercel deployment instructions.
+- Netlify deployment instructions.
+- GitHub integration instructions.
+- Environment variable instructions.
+- Production build instructions.
+- Routing configuration.
+- Security header configuration.
+- Troubleshooting instructions.
+
+Ensure that the application works when deployed.
+
+Do not rely on development-only behavior.
+
+If the backend has not been configured, the local/demo application should still deploy and work.
+
+Clearly explain which features remain in demo mode until the backend is activated.
+
+# 34. COMPLETE README DOCUMENTATION
+
+Create a highly detailed README.md.
+
+Include:
+
+1. Project introduction.
+2. Product vision.
+3. Main features.
+4. Screenshots section with clear placeholders if screenshots are not yet available.
+5. Technology stack.
+6. Architecture overview.
+7. Folder structure.
+8. Prerequisites.
+9. Installation.
+10. Running locally.
+11. Environment variables.
+12. Demo mode.
+13. Authentication architecture.
+14. Database architecture.
+15. Storage architecture.
+16. API integration instructions.
+17. Testing commands.
+18. Production build.
+19. Vercel deployment.
+20. Netlify deployment.
+21. Security practices.
+22. Privacy considerations.
+23. Troubleshooting.
+24. Future development.
+25. License.
+
+Every command must be accurate.
+
+Do not document features that do not exist as if they were implemented.
+
+# 35. IMPLEMENTATION QUALITY
+
+Write clean, professional, maintainable code.
+
+This requirement is extremely important.
+
+Use pure, straightforward, idiomatic code.
+
+By pure code, I mean:
+
+- Clear logic.
+- Minimal unnecessary abstraction.
+- No unnecessary complexity.
+- No duplicated implementations.
+- No unnecessary dependencies.
+- Strong TypeScript typing.
+- Consistent naming.
+- Proper separation of concerns.
+- Reusable components.
+- Small, understandable functions.
+- Predictable state management.
+- Well-defined data contracts.
+- Appropriate error handling.
+
+Avoid:
+
+- Giant components.
+- Giant files.
+- Unnecessary abstractions.
+- Random code snippets.
+- Fragile workarounds.
+- Hardcoded application data.
+- Hardcoded credentials.
+- Hardcoded URLs.
+- Hardcoded user information.
+- Fake functionality.
+- Excessive comments that merely restate code.
+- Suppressed TypeScript errors.
+- Deprecated APIs.
+
+Centralize configuration.
+
+Centralize data definitions.
+
+Centralize reusable constants.
+
+Use environment variables for configurable external services.
+
+Use structured data models.
+
+Avoid scattering magic numbers throughout the application.
+
+Do not make the application dependent on a specific developer's machine.
+
+The project must be understandable and maintainable by another developer.
+
+# 36. NO UNNECESSARY HARDCODING
+
+This requirement must be followed carefully.
+
+Do not hardcode information that should be dynamic or configurable.
+
+For example:
+
+- User profiles must be data-driven.
+- Workout programs must be data-driven.
+- Exercise information must be data-driven.
+- User goals must be dynamic.
+- Workout progress must be calculated from actual records.
+- Charts must use actual application data.
+- Dates must be dynamic.
+- Units must respect user preferences.
+- Theme preferences must be configurable.
+- API endpoints must be centrally configured.
+- Environment-specific settings must not be scattered throughout the code.
+- Navigation must be consistent and reusable.
+
+Static content is acceptable for the initial exercise library and demonstration content, provided it is organized in centralized data files and can later be replaced with backend data.
+
+Never hardcode secret values.
+
+Never put private credentials in client-side code.
+
+Never fabricate real-world statistics.
+
+# 37. FINAL QUALITY EXPECTATIONS
+
+I expect a polished, complete, realistic, and genuinely useful fitness application.
+
+It must not feel like a generic dashboard template.
+
+It must not feel like a school assignment.
+
+It must not feel like a static portfolio demonstration.
+
+It should look and behave like a serious commercial fitness product.
+
+Prioritize:
+
+- Excellent visual design.
+- Functional completeness.
+- Realistic fitness workflows.
+- Reliable data handling.
+- Performance.
+- Security.
+- Accessibility.
+- Maintainability.
+- Responsive design.
+- Deployment readiness.
+
+Every major feature must be implemented to a meaningful working level.
+
+Every important interaction must be tested.
+
+Every page must have complete loading, empty, error, and success states where appropriate.
+
+Every major workflow must have a clear beginning and end.
+
+# 38. FINAL EXECUTION INSTRUCTION — BUILD EVERYTHING
+
+This is a single comprehensive development assignment.
+
+I do not want a proposal-only response.
+
+I do not want you to stop after giving me a roadmap.
+
+I do not want you to ask me to approve ten different development phases.
+
+I want you to independently make the best reasonable technical and creative decisions and implement the entire application in this development session.
+
+Take as much time as the available environment allows.
+
+Think carefully before implementation.
+
+Inspect the project environment and existing files before modifying anything.
+
+Create the project if it does not already exist.
+
+If an existing project exists, inspect its architecture and preserve useful working functionality.
+
+Implement the complete application.
+
+Build all the major pages.
+
+Build all the core workflows.
+
+Build the reusable components.
+
+Build the data architecture.
+
+Build the local persistence system.
+
+Build the backend integration interfaces.
+
+Build the database schemas and security policies where supported.
+
+Build the responsive interface.
+
+Build the testing infrastructure.
+
+Build the deployment configuration.
+
+Build the documentation.
+
+Do not stop at a design preview.
+
+Do not produce pseudocode when executable implementation is possible.
+
+Do not leave important functionality as TODO comments.
+
+Do not create fake API integrations.
+
+Do not claim functionality is complete when it is not.
+
+If you encounter a limitation, work around it intelligently without compromising security or architecture.
+
+If a real external API or credential is required, identify it precisely and continue implementing everything else.
+
+Only ask me for API credentials or other essential external information when it is genuinely necessary.
+
+Never expose those credentials in frontend code.
+
+Before finishing, run all available verification commands and fix the errors you discover.
+
+If you cannot execute a particular test, explicitly say so rather than pretending it passed.
+
+Finally, provide a completion report containing:
+
+- What has been implemented.
+- All major features.
+- Important architectural decisions.
+- Files and folders created.
+- Dependencies installed.
+- Commands to run locally.
+- Environment variables required.
+- Backend configuration requirements.
+- API requirements, if any.
+- Security measures implemented.
+- Tests actually executed and their results.
+- Remaining limitations.
+- Exact Vercel deployment instructions.
+- Exact Netlify deployment instructions.
+- GitHub publishing instructions.
+
+The final deliverable must be a working, complete, locally runnable, GitHub-ready, production-buildable fitness ecosystem.
+
+Do your absolute best.
+
+I want exceptional engineering, original design, real functionality, clean code, and an application that exceeds ordinary expectations.
+
+BEGIN IMPLEMENTATION NOW.
+
+Build the entire application, not merely its description.

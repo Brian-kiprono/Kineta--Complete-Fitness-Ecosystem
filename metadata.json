@@ -1,0 +1,6 @@
+{
+  "name": "Kineta",
+  "description": "Kineta is a local-first, backend-ready digital fitness ecosystem featuring structured workout programs, an interactive exercise library, a live interval and strength workout engine, activity and nutrition logging, training calendar, and progress analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
